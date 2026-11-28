@@ -4,12 +4,13 @@ dofile_once("data/scripts/gun/gun_actions.lua")
 dofile_once("data/scripts/gun/gun_enums.lua")
 
 local entity_id = GetUpdatedEntityID()
-EntityKill(entity_id)									-- one-off
+if not EntityHasTag( entity_id, "mortal" ) then EntityKill( entity_id ) end
 
 local player_id = EntityGetParent( entity_id )
+if player_id == NULL_ENTITY or player_id == nil then player_id = EntityGetRootEntity( entity_id ) end
 if player_id == NULL_ENTITY or player_id == nil then return end
-local x, y = EntityGetTransform( player_id )
 
+local x, y = EntityGetTransform( player_id )
 local key = EntityGetInRadiusWithTag( x, y, 16, "de_wand_stone" )
 if #key > 0 then return end								-- immune
 

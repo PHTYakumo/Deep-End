@@ -233,10 +233,6 @@
 		<PixelScene pos_x="220" pos_y="-75" just_load_an_entity="data/entities/props/anti_forcefield_generator.xml" /> 
 		<PixelScene pos_x="232" pos_y="-215" just_load_an_entity="data/entities/buildings/biome_modifiers/drain_pipe_spawner.xml" />
 
-		<PixelScene pos_x="349" pos_y="-179" just_load_an_entity="data/entities/items/shop_potion_start_00.xml" />
-		<PixelScene pos_x="356" pos_y="-182" just_load_an_entity="data/entities/items/shop_potion_start_00.xml" />
-		<PixelScene pos_x="363" pos_y="-185" just_load_an_entity="data/entities/items/shop_potion_start_00.xml" />
-
 		<PixelScene pos_x="200" pos_y="-100" just_load_an_entity="data/entities/buildings/de_stuff_loader.xml" />
 		<PixelScene pos_x="1540" pos_y="9640" just_load_an_entity="data/entities/buildings/forge_item_check.xml" /> 
 		

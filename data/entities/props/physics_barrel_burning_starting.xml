@@ -1,4 +1,4 @@
-<Entity tags="mortal" >
+<Entity tags="mortal,deep_end_bin" >
 
   <!-- mortal is required so it can explode -->
 

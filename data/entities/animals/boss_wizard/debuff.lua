@@ -56,4 +56,5 @@ for i=1,#players do
     end
 end
 
-EntityKill( entity_id )
+if not EntityHasTag( entity_id, "mortal" ) then EntityKill( entity_id ) end
+EntitySetComponentIsEnabled( entity_id, GetUpdatedComponentID(), false )

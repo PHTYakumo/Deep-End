@@ -3,7 +3,7 @@ dofile_once("data/scripts/gun/procedural/gun_action_utils.lua")
 dofile_once("data/scripts/gun/gun_actions.lua")
 dofile_once("data/scripts/gun/gun_enums.lua")
 
-local player_id, dude = EntityGetParent( GetUpdatedEntityID() ), 0
+local player_id, dude = EntityGetRootEntity( GetUpdatedEntityID() ), 0
 if player_id == NULL_ENTITY or player_id == nil then return end
 
 local x, y, r, sx, sy = EntityGetTransform( player_id )

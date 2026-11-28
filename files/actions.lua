@@ -11495,8 +11495,7 @@ local de_actions_recompose =
 				safety = safety + 1
 			end
 
-			if safety < 100 or ( data.id ~= "RANDOM_SPELL" and data.id ~= "ALL_SPELLS" and data.id ~= "DE_RESET_ALL" ) then data.action( rec )
-			else EntityKill( GetUpdatedEntityID() ) end
+			if safety < 100 or ( data.id ~= "RANDOM_SPELL" and data.id ~= "ALL_SPELLS" and data.id ~= "DE_RESET_ALL" ) then data.action( rec ) end
 			
 			if safety > 0 then c.extra_entities = de_effect_entities_add( c.extra_entities, "data/entities/misc/dmg_type_conversion.xml," ) end
 		end,
