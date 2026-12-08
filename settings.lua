@@ -96,6 +96,58 @@ if string.find( language, "中文" ) or string.find( language, "汉化" ) then
 			},
 		},
 		{
+			category_id = "LOL_SETTING",
+			ui_name = "杂项设置",
+			foldable = true,
+			_folded = true,
+			settings = {
+				{
+					id = "NEW_PERK_ICON",
+					ui_name = "天赋图标重绘",
+					ui_description =
+					"\n   使用新的天赋图标外观",
+					value_default = true,
+					scope = MOD_SETTING_SCOPE_NEW_GAME,
+				},
+				{
+					id = "NIGHTMARE_END",
+					ui_name = "简易结局演出",
+					ui_description =
+					"\n   简化完成游戏的动画效果 (可降低卡顿)",
+					value_default = true,
+					scope = MOD_SETTING_SCOPE_RUNTIME_RESTART,
+				},
+				{
+					id = "LOL_TRANS",
+					ui_name = "害人汉化?",
+					ui_description = 
+					"\n   字面意思.",
+					value_default = false,
+					scope = MOD_SETTING_SCOPE_RUNTIME_RESTART,
+				},
+				{
+					id = "TIME",
+					ui_name = "背景时间流逝速率",
+					ui_description = 
+					"\n   原版是1, 调不调影响不大.",
+					value_default = "240",
+					scope = MOD_SETTING_SCOPE_NEW_GAME,
+				},
+				{
+					id = "BIOME_MODIFIER",
+					ui_name = "环境修正概率",
+					ui_description = 
+					"\n   调整各群系被施加环境修正的概率.",
+					value_default = 2,
+					value_min = 1,
+					value_max = 10,
+					value_display_multiplier = 1,
+					value_display_formatting = " $0/10 ",
+					scope = MOD_SETTING_SCOPE_NEW_GAME,
+				},
+			},
+		},
+		{
 			category_id = "POWER_SETTING",
 			ui_name = "玩法设置",
 			foldable = true,
@@ -200,50 +252,6 @@ if string.find( language, "中文" ) or string.find( language, "汉化" ) then
 					"\n   (可能需要强劲的电脑)",
 					value_default = false,
 					scope = MOD_SETTING_SCOPE_NEW_GAME,
-				},
-			},
-		},
-		{
-			category_id = "LOL_SETTING",
-			ui_name = "杂项设置",
-			foldable = true,
-			_folded = true,
-			settings = {
-				{
-					id = "BIOME_MODIFIER",
-					ui_name = "环境修正概率",
-					ui_description = 
-					"\n   调整各群系被施加环境修正的概率.",
-					value_default = 2,
-					value_min = 1,
-					value_max = 10,
-					value_display_multiplier = 1,
-					value_display_formatting = " $0/10 ",
-					scope = MOD_SETTING_SCOPE_NEW_GAME,
-				},
-				{
-					id = "TIME",
-					ui_name = "背景时间流逝速率",
-					ui_description = 
-					"\n   原版是1, 调不调影响不大.",
-					value_default = "240",
-					scope = MOD_SETTING_SCOPE_NEW_GAME,
-				},
-				{
-					id = "NIGHTMARE_END",
-					ui_name = "简易结局演出",
-					ui_description =
-					"\n   简化完成游戏的动画效果 (可降低卡顿)",
-					value_default = true,
-					scope = MOD_SETTING_SCOPE_RUNTIME_RESTART,
-				},
-				{
-					id = "LOL_TRANS",
-					ui_name = "害人汉化?",
-					ui_description = 
-					"\n   字面意思.",
-					value_default = false,
-					scope = MOD_SETTING_SCOPE_RUNTIME_RESTART,
 				},
 			},
 		},
@@ -380,6 +388,58 @@ else
 			},
 		},
 		{
+			category_id = "LOL_SETTING",
+			ui_name = "Scene settings",
+			foldable = true,
+			_folded = true,
+			settings = {
+				{
+					id = "NEW_PERK_ICON",
+					ui_name = "New perk icons",
+					ui_description =
+					"\n   Use the new style of perk icons.",
+					value_default = true,
+					scope = MOD_SETTING_SCOPE_NEW_GAME,
+				},
+				{
+					id = "NIGHTMARE_END",
+					ui_name = "Simple ending performance",
+					ui_description =
+					"\n   Simplify the death effect ( reduce lag )",
+					value_default = true,
+					scope = MOD_SETTING_SCOPE_RUNTIME_RESTART,
+				},
+				{
+					id = "LOL_TRANS",
+					ui_name = "Chaotic translations",
+					ui_description = 
+					"\n   Add some FUNNY translations?",
+					value_default = false,
+					scope = MOD_SETTING_SCOPE_RUNTIME_RESTART,
+				},
+				{
+					id = "TIME",
+					ui_name = "Time passing velocity in the background",
+					ui_description = 
+					"\n   In the normal game is 1.",
+					value_default = "240",
+					scope = MOD_SETTING_SCOPE_NEW_GAME,
+				},
+				{
+					id = "BIOME_MODIFIER",
+					ui_name = "Biome modifier chance",
+					ui_description = 
+					"\n   The probability that some biomes are modified.",
+					value_default = 2,
+					value_min = 1,
+					value_max = 10,
+					value_display_multiplier = 1,
+					value_display_formatting = " $0/10 ",
+					scope = MOD_SETTING_SCOPE_NEW_GAME,
+				},
+			},
+		},
+		{
 			category_id = "POWER_SETTING",
 			ui_name = "Gameplay settings",
 			foldable = true,
@@ -496,50 +556,6 @@ else
 					"\n           ############                  ########              ###  ",
 					value_default = false,
 					scope = MOD_SETTING_SCOPE_NEW_GAME,
-				},
-			},
-		},
-		{
-			category_id = "LOL_SETTING",
-			ui_name = "Scene settings",
-			foldable = true,
-			_folded = true,
-			settings = {
-				{
-					id = "BIOME_MODIFIER",
-					ui_name = "Biome modifier chance",
-					ui_description = 
-					"\n   The probability that some biomes are modified.",
-					value_default = 2,
-					value_min = 1,
-					value_max = 10,
-					value_display_multiplier = 1,
-					value_display_formatting = " $0/10 ",
-					scope = MOD_SETTING_SCOPE_NEW_GAME,
-				},
-				{
-					id = "TIME",
-					ui_name = "Time passing velocity in the background",
-					ui_description = 
-					"\n   In the normal game is 1.",
-					value_default = "240",
-					scope = MOD_SETTING_SCOPE_NEW_GAME,
-				},
-				{
-					id = "NIGHTMARE_END",
-					ui_name = "Simple ending performance",
-					ui_description =
-					"\n   Simplify the death effect ( reduce lag )",
-					value_default = true,
-					scope = MOD_SETTING_SCOPE_RUNTIME_RESTART,
-				},
-				{
-					id = "LOL_TRANS",
-					ui_name = "Chaotic translations",
-					ui_description = 
-					"\n   Add some FUNNY translations?",
-					value_default = false,
-					scope = MOD_SETTING_SCOPE_RUNTIME_RESTART,
 				},
 			},
 		},
